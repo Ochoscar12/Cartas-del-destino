@@ -1182,6 +1182,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1519104712530201607, guid: 19e5887a0dde9cb4792950291e802592, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1624953174}
+    - targetCorrespondingSourceObject: {fileID: 1519104712530201607, guid: 19e5887a0dde9cb4792950291e802592, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1624953181}
     - targetCorrespondingSourceObject: {fileID: 8044267933605969729, guid: 19e5887a0dde9cb4792950291e802592, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1624953176}
@@ -1275,6 +1278,27 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4164511204261677510, guid: 7060ccd53f17ccd4dbbedf4d7827af71, type: 3}
+--- !u!65 &1624953181
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1624953172}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 10.560019, y: 0.48431396, z: 10.698161}
+  m_Center: {x: -0.19897175, y: -0.25784302, z: -0.17622232}
 --- !u!1 &1919315357
 GameObject:
   m_ObjectHideFlags: 0
@@ -1412,10 +1436,10 @@ Rigidbody:
     m_Bits: 0
   m_ImplicitCom: 1
   m_ImplicitTensor: 1
-  m_UseGravity: 0
+  m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 116
+  m_Constraints: 112
   m_CollisionDetection: 1
 --- !u!114 &1919315363
 MonoBehaviour:
@@ -1492,7 +1516,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveSpeed: 5
-  gravity: 0
+  gravity: -1
   cameraTransform: {fileID: 330585546}
   mouseSensitivity: 5
   maxLookAngle: 80
